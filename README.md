@@ -1,12 +1,60 @@
-# React + Vite
+🌦 Weather-dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Weather-dashboard is a weather dashboard web app that allows users to search for real-time and forecast weather conditions for any city using the OpenWeather API.
+It is built as part of my ALX Frontend Capstone Project.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔍 Search City Weather – Find current weather by entering a city name
+
+📱 Responsive Design – Works seamlessly on mobile and desktop
+
+⭐ User-Friendly UI – Simple and clean interface with dynamic weather icons
+
+
+
+🛠 Tech Stack
+
+React JS – Frontend framework
+
+Tailwind CSS – Styling and responsiveness
+
+OpenWeather API – Weather data source
+
+GitHub Pages / Netlify Deployment
+
+
+
+📂 Project Structure
+
+WeatherSphere/
+│── public/              # Static files  
+│── src/  
+│   ├── components/      # Reusable UI components (SearchBar, WeatherCard, ErrorMessage)  
+│   ├── assets/          # Images, icons  
+│   ├── App.jsx          # Root component  
+│   └── index.js         # Entry point  
+│── package.json  
+│── README.md
+
+🔑 API Key Setup
+
+1. Get your free API key from OpenWeather API
+
+
+2. Create a .env file in your root folder and add:
+
+REACT_APP_OPENWEATHER_API_KEY=your_api_key_here
+
+
+3. Restart your development server.
+
+
+👩‍💻 Author
+
+Rebi Edward Akpa
+Frontend Developer | Tech Enthusiast
+
+📧 Email: isiguzorrichard@gmail.com
